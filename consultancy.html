@@ -1,0 +1,350 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Consultancy | Dr Alberto Ardid</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    .cloudbreak-hero {
+      background: linear-gradient(135deg, #0a1628 0%, #1a2e4a 100%);
+      color: #fff;
+      padding: 3.5rem 0;
+    }
+    .cloudbreak-hero-inner {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 3rem;
+      align-items: center;
+    }
+    .cloudbreak-hero h2 {
+      color: #fff;
+      font-size: 2rem;
+      margin-bottom: 0.5rem;
+    }
+    .cloudbreak-hero .tagline {
+      color: rgba(255,255,255,0.75);
+      font-size: 1rem;
+      margin-bottom: 1.25rem;
+    }
+    .cloudbreak-hero p {
+      color: rgba(255,255,255,0.88);
+      font-size: 0.95rem;
+      line-height: 1.8;
+      max-width: 620px;
+    }
+    .cb-logo-wrap { text-align: center; }
+    .cb-logo-img {
+      max-width: 220px;
+      filter: brightness(0) invert(1);
+      opacity: 0.9;
+    }
+    .cb-visit-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      margin-top: 1.5rem;
+      padding: 0.65rem 1.4rem;
+      background: var(--accent);
+      color: #fff;
+      border-radius: 6px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      text-decoration: none;
+      transition: background 0.18s;
+    }
+    .cb-visit-btn:hover { background: var(--accent-light); color: #fff; }
+
+    .trust-strip {
+      background: var(--bg-light);
+      border-bottom: 1px solid var(--border);
+      padding: 1rem 0;
+    }
+    .trust-strip-inner {
+      display: flex;
+      gap: 2.5rem;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    .trust-strip-item {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.87rem;
+      color: var(--text-light);
+      font-weight: 500;
+    }
+    .trust-strip-item i { color: var(--accent); }
+
+    .service-cards-cb {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1.25rem;
+    }
+    .service-card-cb {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.6rem 1.5rem;
+      border-top: 4px solid #0a1628;
+    }
+    .service-card-cb .icon { font-size: 1.8rem; margin-bottom: 0.85rem; }
+    .service-card-cb h3 { font-size: 1rem; color: #0a1628; margin-bottom: 0.5rem; }
+    .service-card-cb p  { font-size: 0.875rem; color: var(--text-light); line-height: 1.65; }
+
+    .who-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1rem;
+    }
+    .who-card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.25rem;
+    }
+    .who-card h4 { color: var(--primary); font-size: 0.93rem; margin-bottom: 0.4rem; }
+    .who-card p  { font-size: 0.84rem; color: var(--text-light); line-height: 1.6; }
+
+    .geo-strip { display: flex; gap: 1rem; flex-wrap: wrap; margin-top: 1.5rem; }
+    .geo-pill {
+      padding: 0.45rem 1rem;
+      background: #0a1628;
+      color: rgba(255,255,255,0.9);
+      border-radius: 20px;
+      font-size: 0.85rem;
+      font-weight: 500;
+    }
+
+    @media (max-width: 680px) {
+      .cloudbreak-hero-inner { grid-template-columns: 1fr; }
+      .cb-logo-wrap { order: -1; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <nav>
+    <a class="nav-brand" href="index.html">Dr Alberto <span>Ardid</span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">&#9776;</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="research.html">Research</a></li>
+      <li><a href="publications.html">Publications</a></li>
+      <li><a href="teaching.html">Teaching</a></li>
+      <li><a href="consultancy.html" class="active">Consultancy</a></li>
+      <li><a href="media.html">Outreach &amp; Media</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <img class="nav-avatar" src="img/profile.jpg" alt="Dr Alberto Ardid" id="navAvatar" title="Dr Alberto Ardid">
+  </nav>
+</header>
+
+<div class="lightbox" id="lightbox">
+  <img src="img/profile.jpg" alt="Dr Alberto Ardid">
+</div>
+
+<!-- CLOUDBREAK HERO -->
+<div class="cloudbreak-hero">
+  <div class="container">
+    <div class="cloudbreak-hero-inner">
+      <div>
+        <h2 style="display:flex;align-items:center;gap:0.75rem;">
+          Cloudbreak Analytics
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" style="width:48px;height:48px;flex-shrink:0;">
+            <rect width="32" height="32" rx="6" fill="#0f172a"/>
+            <rect x="10" y="14" width="4" height="12" rx="1" fill="#38bdf8" opacity=".7"/>
+            <rect x="16" y="10" width="4" height="16" rx="1" fill="#0ea5e9" opacity=".85"/>
+            <rect x="22" y="6" width="4" height="20" rx="1" fill="#0284c7"/>
+            <path d="M8 14c0-4 3-7 7-7 1 0 2 .2 3 .5C17 4.5 14.5 2 11 2 6.5 2 3 5.5 3 10c0 3 1.5 5.5 4 7h1z" fill="white" opacity=".9"/>
+            <path d="M6 10 Q16 4 26 8" stroke="#f97316" stroke-width="2" fill="none" stroke-linecap="round"/>
+          </svg>
+        </h2>
+        <p class="tagline">AI-Powered Climate, Hazard &amp; Operational Intelligence</p>
+        <p>
+          Cloudbreak Analytics is my consultancy practice, bridging academic research and
+          real-world deployment. We transform complex environmental and operational data into
+          faster decisions, deeper insights, and smarter strategies for organisations managing
+          risk in New Zealand, Australia, and Latin America.
+        </p>
+        <a class="cb-visit-btn" href="https://www.cloudbreakanalytics.co.nz" target="_blank" rel="noopener">
+          <i class="fas fa-external-link-alt"></i> Visit cloudbreakanalytics.co.nz
+        </a>
+      </div>
+      <div class="cb-logo-wrap">
+        <img class="cb-logo-img"
+             src="https://www.cloudbreakanalytics.co.nz/logo.png"
+             alt="Cloudbreak Analytics logo"
+             onerror="this.style.display='none'">
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- TRUST STRIP -->
+<div class="trust-strip">
+  <div class="container">
+    <div class="trust-strip-inner">
+      <div class="trust-strip-item"><i class="fas fa-check-circle"></i> Peer-reviewed methods</div>
+      <div class="trust-strip-item"><i class="fas fa-check-circle"></i> On-premise &amp; privacy-first</div>
+      <div class="trust-strip-item"><i class="fas fa-check-circle"></i> Research to production</div>
+      <div class="trust-strip-item"><i class="fas fa-check-circle"></i> NZ, Australia &amp; Latin America</div>
+    </div>
+  </div>
+</div>
+
+<!-- WHAT I BRING -->
+<section>
+  <div class="container">
+    <h2 class="section-title">What I Bring to Consultancy</h2>
+    <p style="max-width:780px; line-height:1.85; margin-bottom:1.75rem;">
+      My consultancy work is a direct extension of my academic research. Every method we deploy
+      is grounded in peer-reviewed science, published in <em>Nature Communications</em>,
+      <em>JGR</em>, <em>GRL</em>, and <em>IJWF</em>, validated against real-world hazard
+      datasets. I bring the same rigour to client engagements that I bring to research.
+    </p>
+    <div class="service-cards-cb">
+
+      <div class="service-card-cb">
+        <div class="icon">🌋</div>
+        <h3>Natural Hazard Analytics</h3>
+        <p>Wildfire intelligence, flood and drought modelling, volcanic risk assessment, and
+        multi-hazard scenarios powered by the same machine learning tools underpinning my
+        published research.</p>
+      </div>
+
+      <div class="service-card-cb">
+        <div class="icon">🌦️</div>
+        <h3>Climate-Risk Modelling</h3>
+        <p>Future climate projections, scenario analysis, and spatially explicit risk mapping
+        to help organisations plan infrastructure and operations under long-term uncertainty.</p>
+      </div>
+
+      <div class="service-card-cb">
+        <div class="icon">📊</div>
+        <h3>Dashboards &amp; Decision Support</h3>
+        <p>Interactive visualisation platforms, automated reporting pipelines, and AI-generated
+        narratives that turn complex data into clear, actionable intelligence for decision-makers.</p>
+      </div>
+
+      <div class="service-card-cb">
+        <div class="icon">🤖</div>
+        <h3>AI &amp; Custom Software</h3>
+        <p>On-premise AI deployment, LLM applications, geospatial pipelines, data engineering,
+        and full-stack product development, from research prototype to operational system.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- WHO WE SERVE -->
+<section class="bg-light">
+  <div class="container">
+    <h2 class="section-title">Who We Serve</h2>
+    <div class="who-grid">
+      <div class="who-card">
+        <h4>Government &amp; Emergency Management</h4>
+        <p>Real-time hazard intelligence and planning tools for agencies responsible for public safety, civil defence, and environmental regulation.</p>
+      </div>
+      <div class="who-card">
+        <h4>Utilities &amp; Infrastructure</h4>
+        <p>Climate exposure assessment and operational analytics for energy networks, water systems, transport corridors, and telecommunications.</p>
+      </div>
+      <div class="who-card">
+        <h4>Insurance &amp; Finance</h4>
+        <p>Quantified hazard exposure, scenario modelling, and portfolio risk analytics for underwriting, actuarial, and investment decisions.</p>
+      </div>
+      <div class="who-card">
+        <h4>Research &amp; Innovation</h4>
+        <p>Scientific software development, research translation, and collaborative R&amp;D for universities, CRIs, and innovation programmes.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GEOGRAPHY -->
+<section>
+  <div class="container">
+    <h2 class="section-title">Where We Work</h2>
+    <p style="max-width:700px; line-height:1.85; margin-bottom:1rem;">
+      Headquartered in Christchurch, we deliver projects across Aotearoa New Zealand, Australia,
+      and Latin America, wherever complex environmental data needs to become clear, actionable intelligence.
+    </p>
+    <div class="geo-strip">
+      <span class="geo-pill">🇳🇿 New Zealand (headquarters)</span>
+      <span class="geo-pill">🇦🇺 Australia (fire forecasting &amp; climate risk)</span>
+      <span class="geo-pill">🌎 Latin America (custom AI &amp; data science)</span>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="bg-light">
+  <div class="container" style="text-align:center; max-width:640px;">
+    <h2 class="section-title" style="display:block; text-align:center;">Work with Cloudbreak Analytics</h2>
+    <p style="line-height:1.85; margin-bottom:1.5rem;">
+      Whether you need a pilot project, an applied research collaboration, or a custom
+      analytical system. We would like to hear from you.
+    </p>
+    <div style="display:flex; gap:1rem; justify-content:center; flex-wrap:wrap;">
+      <a href="https://www.cloudbreakanalytics.co.nz/contact.html" target="_blank" rel="noopener"
+         style="display:inline-flex;align-items:center;gap:0.5rem;padding:0.65rem 1.4rem;background:#0a1628;color:#fff;border-radius:6px;font-weight:600;font-size:0.9rem;text-decoration:none;">
+        <i class="fas fa-external-link-alt"></i> Contact Cloudbreak Analytics
+      </a>
+      <a href="contact.html"
+         style="display:inline-flex;align-items:center;gap:0.5rem;padding:0.65rem 1.4rem;border:2px solid var(--primary);color:var(--primary);border-radius:6px;font-weight:600;font-size:0.9rem;text-decoration:none;">
+        <i class="fas fa-envelope"></i> Contact me directly
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <div>
+        <h4>Dr Alberto Ardid</h4>
+        <p>Lecturer (Associate Professor), Civil and Environmental Engineering<br>University of Canterbury<br>Christchurch, New Zealand</p>
+        <p style="margin-top:0.75rem;"><i class="fas fa-phone" style="margin-right:0.4rem;"></i>+64 3 369 1487</p>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="research.html">Research</a></li>
+          <li><a href="publications.html">Publications</a></li>
+          <li><a href="teaching.html">Teaching &amp; Students</a></li>
+          <li><a href="consultancy.html">Consultancy</a></li>
+          <li><a href="media.html">Outreach &amp; Media</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Cloudbreak Analytics</h4>
+        <ul>
+          <li><a href="https://www.cloudbreakanalytics.co.nz" target="_blank" rel="noopener">cloudbreakanalytics.co.nz</a></li>
+          <li><a href="mailto:contact@cloudbreakanalytics.co.nz">contact@cloudbreakanalytics.co.nz</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="footer-copy">&copy; 2026 Dr Alberto Ardid , University of Canterbury</p>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('navToggle').addEventListener('click', function() {
+    document.getElementById('navLinks').classList.toggle('open');
+  });
+  var _avatar = document.getElementById('navAvatar');
+  var _lb = document.getElementById('lightbox');
+  if (_avatar && _lb) {
+    _avatar.addEventListener('click', function(e) { e.stopPropagation(); _lb.classList.add('open'); });
+    _lb.addEventListener('click', function() { _lb.classList.remove('open'); });
+    document.addEventListener('keydown', function(e) { if (e.key === 'Escape') _lb.classList.remove('open'); });
+  }
+</script>
+</body>
+</html>

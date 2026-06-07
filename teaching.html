@@ -1,0 +1,320 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Teaching &amp; Students | Alberto Ardid</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    .course-detail { font-size:0.78rem; color:var(--text-light); margin-top:0.2rem; }
+    .role-badge {
+      display:inline-block; font-size:0.7rem; font-weight:600; padding:0.1rem 0.5rem;
+      border-radius:10px; margin-left:0.4rem; vertical-align:middle;
+    }
+    .role-coord  { background:#fff3e0; color:#b45309; }
+    .role-lect   { background:#e8f0fe; color:#1a56db; }
+    .role-cover  { background:#f3f3f3; color:#555; }
+    .supv-badge  {
+      display:inline-block; font-size:0.7rem; font-weight:600; padding:0.1rem 0.5rem;
+      border-radius:10px; margin-top:0.4rem;
+    }
+    .supv-primary { background:#e8f5e9; color:#2e7d32; }
+    .supv-co      { background:#e8f0fe; color:#1a56db; }
+    .supv-inst    { font-size:0.75rem; color:var(--text-light); margin-top:0.15rem; }
+    .workshop-list { display:flex; flex-direction:column; gap:0.75rem; }
+    .workshop-item {
+      background:#fff; border:1px solid var(--border); border-radius:var(--radius);
+      padding:0.9rem 1.2rem; display:grid; grid-template-columns:1fr auto; gap:1rem; align-items:start;
+    }
+    .workshop-item h4 { font-size:0.92rem; color:var(--primary); margin-bottom:0.15rem; }
+    .workshop-item p  { font-size:0.82rem; color:var(--text-light); }
+    .workshop-year    { font-size:0.82rem; font-weight:700; color:var(--accent); white-space:nowrap; }
+  </style>
+</head>
+<body>
+
+<header>
+  <nav>
+    <a class="nav-brand" href="index.html">Alberto <span>Ardid</span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">&#9776;</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="research.html">Research</a></li>
+      <li><a href="publications.html">Publications</a></li>
+      <li><a href="teaching.html" class="active">Teaching</a></li>
+      <li><a href="consultancy.html">Consultancy</a></li>
+      <li><a href="media.html">Outreach &amp; Media</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <img class="nav-avatar" src="img/profile.jpg" alt="Dr Alberto Ardid" id="navAvatar" title="Dr Alberto Ardid">
+  </nav>
+</header>
+<div class="lightbox" id="lightbox">
+  <img src="img/profile.jpg" alt="Dr Alberto Ardid">
+</div>
+
+<div class="page-header">
+  <div class="container">
+    <h1>Teaching &amp; Students</h1>
+    <p>Courses at University of Canterbury and postgraduate supervision</p>
+  </div>
+</div>
+
+<!-- TEACHING PHILOSOPHY -->
+<section>
+  <div class="container">
+    <h2 class="section-title">Teaching Philosophy</h2>
+    <p style="max-width:780px; line-height:1.85; margin-bottom:1rem;">
+      My teaching bridges geophysics, data science, and environmental engineering. I aim to equip
+      students with modern computational and modelling skills: Python programming, Bayesian methods,
+      machine learning, and time series analysis, grounded in real physical systems and societal problems.
+    </p>
+    <p style="max-width:780px; line-height:1.85;">
+      Research-informed teaching is central to my approach. Students in my courses work with real
+      hazard datasets (seismic, weather, streamflow) and are introduced to state-of-the-art
+      methodologies directly linked to my group's research publications.
+    </p>
+  </div>
+</section>
+
+<!-- COURSES -->
+<section class="bg-light">
+  <div class="container">
+    <h2 class="section-title">Courses Taught</h2>
+    <div class="teaching-list">
+
+      <div class="course-item">
+        <div class="course-code">ENCN205</div>
+        <div>
+          <div class="course-name">Applied Data Analysis</div>
+          <div class="course-detail">Year 2 &middot; ~250 students
+            <span class="role-badge role-coord">Coordinator / Lecturer / Developer</span>
+          </div>
+        </div>
+        <div class="course-year">2026</div>
+      </div>
+
+      <div class="course-item">
+        <div class="course-code">ENCN375</div>
+        <div>
+          <div class="course-name">Systems Engineering for a Changing Climate</div>
+          <div class="course-detail">Year 3 &middot; ~250 students
+            <span class="role-badge role-lect">Lecturer / Developer</span>
+          </div>
+        </div>
+        <div class="course-year">2026</div>
+      </div>
+
+      <div class="course-item">
+        <div class="course-code">ENCN404</div>
+        <div>
+          <div class="course-name">Modern Modelling Practices for Civil Engineering</div>
+          <div class="course-detail">Year 4 &middot; ~20 students
+            <span class="role-badge role-lect">Lecturer / Developer</span>
+          </div>
+        </div>
+        <div class="course-year">2024–present</div>
+      </div>
+
+      <div class="course-item">
+        <div class="course-code">ENCI646</div>
+        <div>
+          <div class="course-name">Flood Analysis, Modelling and Management</div>
+          <div class="course-detail">Masters &middot; ~10 students
+            <span class="role-badge role-lect">Lecturer / Developer</span>
+          </div>
+        </div>
+        <div class="course-year">2024–present</div>
+      </div>
+
+      <div class="course-item">
+        <div class="course-code">ENCN304</div>
+        <div>
+          <div class="course-name">Applied Mathematical Methods</div>
+          <div class="course-detail">Year 3 &middot; ~280 students
+            <span class="role-badge role-cover">Cover Lecturer</span>
+          </div>
+        </div>
+        <div class="course-year">2026</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- WORKSHOPS -->
+<section>
+  <div class="container">
+    <h2 class="section-title">Workshops &amp; Training</h2>
+    <div class="workshop-list">
+
+      <div class="workshop-item">
+        <div>
+          <h4>Boosting Academic Productivity with AI (Claude Code)</h4>
+          <p>~30 department academics, Civil &amp; Natural Resources Engineering, with ongoing individual support</p>
+        </div>
+        <div class="workshop-year">2026</div>
+      </div>
+
+      <div class="workshop-item">
+        <div>
+          <h4>Neural Networks Workshop</h4>
+          <p>QuakeCoRE Emerging Researchers</p>
+        </div>
+        <div class="workshop-year">2024</div>
+      </div>
+
+      <div class="workshop-item">
+        <div>
+          <h4>Python for Geoscientists</h4>
+          <p>Geology students, School of Earth and Environment, University of Canterbury</p>
+        </div>
+        <div class="workshop-year">2024</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CURRENT STUDENTS -->
+<section class="bg-light">
+  <div class="container">
+    <h2 class="section-title">Current Postgraduate Students</h2>
+    <div class="students-grid">
+
+      <div class="student-card">
+        <h4>Hernandez, K.</h4>
+        <p class="topic">Multi-Data Integration to Improve Short-Term Eruption Forecasts Using Machine Learning</p>
+        <p class="supv-inst">PhD &middot; University of Canterbury</p>
+        <span class="supv-badge supv-primary">Primary Supervisor</span>
+        <p class="since">2026 – present</p>
+      </div>
+
+      <div class="student-card">
+        <h4>Hekmatkhah, R.</h4>
+        <p class="topic">Physics-based modelling of hydrothermal eruption precursors</p>
+        <p class="supv-inst">PhD &middot; University of Canterbury</p>
+        <span class="supv-badge supv-co">Co-Supervisor</span>
+        <p class="since">2026 – present</p>
+      </div>
+
+      <div class="student-card">
+        <h4>Okhrimchuk, R.</h4>
+        <p class="topic">Geothermal prospectivity for gold and other relevant minerals using GIS and data-driven modelling</p>
+        <p class="supv-inst">PhD &middot; University of Canterbury</p>
+        <span class="supv-badge supv-co">Co-Supervisor</span>
+        <p class="since">2026 – present</p>
+      </div>
+
+      <div class="student-card">
+        <h4>Senior, E.</h4>
+        <p class="topic">Advancing Avalanche Detection and Forecasting Using Geophysical Monitoring and Machine Learning</p>
+        <p class="supv-inst">PhD &middot; University of Canterbury</p>
+        <span class="supv-badge supv-co">Co-Supervisor</span>
+        <p class="since">2026 – present</p>
+      </div>
+
+      <div class="student-card">
+        <h4>Constanza</h4>
+        <p class="topic">Data Science for Wine Fermentation</p>
+        <p class="supv-inst">PhD &middot; Lincoln University</p>
+        <span class="supv-badge supv-co">Co-Supervisor</span>
+        <p class="since">2026 – present</p>
+      </div>
+
+      <div class="student-card">
+        <h4>Marconi, Sol</h4>
+        <p class="topic">Whakaari gas flux: pulsatory degassing in the lead up to the 2019 eruption</p>
+        <p class="supv-inst">MSc &middot; Civil &amp; Environmental Engineering, UC</p>
+        <span class="supv-badge supv-co">Co-Supervisor</span>
+        <p class="since">2026 – present</p>
+      </div>
+
+      <div class="student-card">
+        <h4>Correa, G.</h4>
+        <p class="topic">Volcanic Eruption Forecasting at Tungurahua Volcano</p>
+        <p class="supv-inst">MSc &middot; Geosciences</p>
+        <span class="supv-badge supv-co">Co-Supervisor</span>
+        <p class="since">2026 – present</p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- STUDENT OPPORTUNITIES -->
+<section class="bg-light">
+  <div class="container">
+    <h2 class="section-title">Student Opportunities</h2>
+    <p style="max-width:780px; line-height:1.85; margin-bottom:1.25rem;">
+      I regularly supervise Honours, Masters, and PhD students working at the intersection of
+      geophysics, machine learning, and environmental hazard science. If you are interested in
+      joining the group, please <a href="contact.html">get in touch</a> with a brief description
+      of your background and research interests.
+    </p>
+    <p style="max-width:780px; line-height:1.85; margin-bottom:1.25rem;">
+      Current areas of interest for new students include:
+    </p>
+    <ul style="max-width:700px; margin-left:1.5rem; line-height:2;">
+      <li>AI/ML for volcanic eruption early warning</li>
+      <li>Wildfire danger forecasting under climate change</li>
+      <li>Geothermal prospectivity mapping</li>
+      <li>Physics-informed deep learning for flood forecasting</li>
+      <li>Avalanche detection from geophysical signals</li>
+      <li>Generative AI applications in hazard science</li>
+    </ul>
+    <p style="max-width:780px; line-height:1.85; margin-top:1rem;">
+      Students from geophysics, engineering, data science, mathematics, or related fields are
+      welcome. Strong programming skills (Python preferred) are an advantage.
+    </p>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <div>
+        <h4>Alberto Ardid</h4>
+        <p>Lecturer, Civil and Environmental Engineering<br>University of Canterbury<br>Christchurch, New Zealand</p>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="research.html">Research</a></li>
+          <li><a href="publications.html">Publications</a></li>
+          <li><a href="teaching.html">Teaching &amp; Students</a></li>
+          <li><a href="consultancy.html">Consultancy</a></li>
+          <li><a href="media.html">Outreach &amp; Media</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Profiles</h4>
+        <ul>
+          <li><a href="https://scholar.google.com/citations?user=Cnxcz8AAAAAJ" target="_blank" rel="noopener">Google Scholar</a></li>
+          <li><a href="https://orcid.org/0000-0001-8040-8193" target="_blank" rel="noopener">ORCID</a></li>
+          <li><a href="https://profiles.canterbury.ac.nz/Alberto-Ardid" target="_blank" rel="noopener">UC Profile</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="footer-copy">&copy; 2026 Alberto Ardid , University of Canterbury</p>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('navToggle').addEventListener('click', function() {
+    document.getElementById('navLinks').classList.toggle('open');
+  });
+
+  var _avatar = document.getElementById('navAvatar');
+  var _lb = document.getElementById('lightbox');
+  if (_avatar && _lb) {
+    _avatar.addEventListener('click', function(e) { e.stopPropagation(); _lb.classList.add('open'); });
+    _lb.addEventListener('click', function() { _lb.classList.remove('open'); });
+    document.addEventListener('keydown', function(e) { if (e.key === 'Escape') _lb.classList.remove('open'); });
+  }</script>
+</body>
+</html>

@@ -1,0 +1,314 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dr Alberto Ardid | Environmental Informatics, UC</title>
+  <meta name="description" content="Dr Alberto Ardid, Lecturer (Associate Professor) at University of Canterbury specialising in AI-driven natural hazard forecasting: volcanic eruptions, wildfires, floods, and avalanches.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <nav>
+    <a class="nav-brand" href="index.html">Dr Alberto <span>Ardid</span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">&#9776;</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="research.html">Research</a></li>
+      <li><a href="publications.html">Publications</a></li>
+      <li><a href="teaching.html">Teaching</a></li>
+      <li><a href="consultancy.html">Consultancy</a></li>
+      <li><a href="media.html">Outreach &amp; Media</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <img class="nav-avatar" src="img/profile.jpg" alt="Dr Alberto Ardid" id="navAvatar" title="Dr Alberto Ardid">
+  </nav>
+</header>
+<div class="lightbox" id="lightbox">
+  <img src="img/profile.jpg" alt="Dr Alberto Ardid">
+</div>
+
+<!-- HERO -->
+<section class="hero" style="background: linear-gradient(rgba(10,22,48,0.68), rgba(10,22,48,0.78)), url('img/volc2.jpg') center 40%/cover no-repeat;">
+  <div class="container">
+    <div class="hero-inner">
+      <div>
+        <h1>Dr Alberto Ardid</h1>
+        <p class="title-line">Lecturer (Associate Professor), Civil and Environmental Engineering</p>
+        <p class="affil-line">University of Canterbury, Christchurch, New Zealand</p>
+        <p class="hero-bio">
+          I am a geophysicist and data scientist specialising in Environmental Informatics.
+          My research develops probabilistic and machine learning models for natural hazard
+          forecasting of volcanic eruptions, wildfires, snow avalanches, and floods,
+          by integrating time series analysis, Bayesian inference, and deep learning with
+          real-time observational data. My tools are designed to generalise across hazard
+          systems and to be deployable in under-resourced monitoring settings.
+        </p>
+        <div class="social-links">
+          <a href="https://scholar.google.com/citations?user=Cnxcz8AAAAAJ" target="_blank" rel="noopener">
+            <i class="fas fa-graduation-cap"></i> Google Scholar
+          </a>
+          <a href="https://orcid.org/0000-0001-8040-8193" target="_blank" rel="noopener">
+            <i class="fab fa-orcid"></i> ORCID
+          </a>
+          <a href="https://www.linkedin.com/in/alberto-ardid" target="_blank" rel="noopener">
+            <i class="fab fa-linkedin"></i> LinkedIn
+          </a>
+          <a href="https://twitter.com/AlbertoArdid" target="_blank" rel="noopener">
+            <i class="fab fa-x-twitter"></i> X / Twitter
+          </a>
+          <a href="https://www.researchgate.net/profile/Alberto-Ardid-Segura-2" target="_blank" rel="noopener">
+            <i class="fab fa-researchgate"></i> ResearchGate
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RESEARCH OVERVIEW -->
+<section class="bg-light">
+  <div class="container">
+    <h2 class="section-title">Research Themes</h2>
+    <div class="research-grid">
+      <div class="research-card">
+        <div class="icon">🌋</div>
+        <h3>Volcanic Eruption Forecasting</h3>
+        <p>Applying machine learning to seismic time series to identify transferable eruption precursors across diverse volcanic settings. Our ergodic and transfer-learning approaches work even at data-scarce volcanoes.</p>
+      </div>
+      <div class="research-card">
+        <div class="icon">🔥</div>
+        <h3>Wildfire Danger Forecasting</h3>
+        <p>Sub-hourly fire-potential forecasting using ML on weather time series. We build cost-effective, real-time tools deployable in regions with limited historical fire records via transfer learning.</p>
+      </div>
+      <div class="research-card">
+        <div class="icon">♨️</div>
+        <h3>Geothermal &amp; Geyser Systems</h3>
+        <p>Bayesian magnetotelluric inversion and multi-channel data modelling to image clay caps, quantify heat flux, and infer subsurface structure in geothermal and geyser fields.</p>
+      </div>
+      <div class="research-card">
+        <div class="icon">🌊</div>
+        <h3>Floods &amp; Hydrology</h3>
+        <p>Physics-informed LSTM models for real-time river flow forecasting and integrating ML into hydrology education, extending deep learning tools to flood analysis and avalanche detection.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HIGHLIGHTED PUBLICATIONS -->
+<section>
+  <div class="container">
+    <h2 class="section-title">Selected Publications</h2>
+
+    <div class="metrics-row">
+      <div class="metric-box"><div class="num">222+</div><div class="lbl">Citations</div></div>
+      <div class="metric-box"><div class="num">9</div><div class="lbl">h-index</div></div>
+      <div class="metric-box"><div class="num">8</div><div class="lbl">i10-index</div></div>
+      <div class="metric-box"><div class="num">2</div><div class="lbl">Nature Communications</div></div>
+    </div>
+
+    <ul class="pub-list">
+      <li class="pub-item nature">
+        <p class="pub-authors">Ardid, A., Dempsey, D., Caudron, C., Cronin, S., Kennedy, B., Girona, T., … De Angelis, S.</p>
+        <p class="pub-title">
+          <a href="https://doi.org/10.1038/s41467-025-56689-x" target="_blank" rel="noopener">
+            Ergodic seismic precursors and transfer learning for short-term eruption forecasting at data-scarce volcanoes
+          </a>
+        </p>
+        <p class="pub-venue"><em>Nature Communications</em> 16, 1758 (2025)</p>
+        <div class="pub-badges">
+          <span class="badge badge-nature">Nature Communications</span>
+          <span class="badge badge-cites">18 citations</span>
+        </div>
+      </li>
+
+      <li class="pub-item nature">
+        <p class="pub-authors">Ardid, A., Dempsey, D., Caudron, C., &amp; Cronin, S.</p>
+        <p class="pub-title">
+          <a href="https://doi.org/10.1038/s41467-022-29681-y" target="_blank" rel="noopener">
+            Seismic precursors to the Whakaari 2019 phreatic eruption are transferable to other eruptions and volcanoes
+          </a>
+        </p>
+        <p class="pub-venue"><em>Nature Communications</em> 13, 2002 (2022)</p>
+        <div class="pub-badges">
+          <span class="badge badge-nature">Nature Communications</span>
+          <span class="badge badge-cites">60 citations</span>
+        </div>
+      </li>
+
+      <li class="pub-item highlight">
+        <p class="pub-authors">Ardid, A., Valencia, A., Power, A., Boer, M.M., Katurji, M., Gross, S., &amp; Dempsey, D.</p>
+        <p class="pub-title">
+          <a href="https://doi.org/10.1071/WF24113" target="_blank" rel="noopener">
+            Sub-hourly forecasting of fire potential using machine learning on time series of surface weather variables
+          </a>
+        </p>
+        <p class="pub-venue"><em>International Journal of Wildland Fire</em> 34(1) (2025)</p>
+        <div class="pub-badges">
+          <span class="badge badge-top">Wildfire Forecasting</span>
+        </div>
+      </li>
+
+      <li class="pub-item highlight">
+        <p class="pub-authors">Ardid, A., Archer, R., Bertrand, E., Sepulveda, F., Tarits, P., &amp; Dempsey, D.</p>
+        <p class="pub-title">
+          <a href="https://doi.org/10.1029/2020GL092056" target="_blank" rel="noopener">
+            Heat Transfer Through the Wairakei–Tauhara Geothermal System Quantified by Multi-Channel Data Modeling
+          </a>
+        </p>
+        <p class="pub-venue"><em>Geophysical Research Letters</em> 48(8) (2021)</p>
+        <div class="pub-badges">
+          <span class="badge badge-jgr">GRL</span>
+          <span class="badge badge-cites">21 citations</span>
+        </div>
+      </li>
+    </ul>
+
+    <p style="margin-top:1.5rem;">
+      <a href="publications.html">View all publications &rarr;</a>
+    </p>
+  </div>
+</section>
+
+<!-- RECENT NEWS -->
+<section class="bg-light">
+  <div class="container">
+    <h2 class="section-title">News &amp; Highlights</h2>
+    <div class="news-list">
+      <div class="news-item">
+        <span class="news-date">2026</span>
+        <p class="news-text"><strong>UN Chair:</strong> Appointed Chair of the Topic Group on AI for Volcanic Eruption Forecasting within the <em>Global Initiative on Resilience to Natural Hazards through AI Solutions</em> (United Nations).</p>
+      </div>
+      <div class="news-item">
+        <span class="news-date">2026</span>
+        <p class="news-text"><strong>New paper:</strong> <em>From forecast skill to economic value: sub-hourly wildfire potential forecasting across Australian regions</em> published in <em>International Journal of Wildland Fire</em>.</p>
+      </div>
+      <div class="news-item">
+        <span class="news-date">2025</span>
+        <p class="news-text"><strong>NZ Geophysics Prize:</strong> Awarded the New Zealand Geophysics Prize for the most outstanding research publication in geophysics related to New Zealand (Geoscience Society of New Zealand).</p>
+      </div>
+      <div class="news-item">
+        <span class="news-date">2025</span>
+        <p class="news-text"><strong>Keynote at FireNZ 2025:</strong> Invited keynote on AI-powered wildfire forecasting for better decision-making.</p>
+      </div>
+      <div class="news-item">
+        <span class="news-date">2025</span>
+        <p class="news-text"><strong>Keynote at UFBA AGM 2025:</strong> Keynote on AI-powered wildfire forecasting.</p>
+      </div>
+      <div class="news-item">
+        <span class="news-date">2024</span>
+        <p class="news-text"><strong>Allianz Climate Risk Award:</strong> Recognised for innovative ML-based wildfire danger forecasting system providing real-time, sub-hourly updates using cost-effective infrastructure.</p>
+      </div>
+      <div class="news-item">
+        <span class="news-date">2025</span>
+        <p class="news-text"><strong>New paper in <em>Nature Communications</em>:</strong> Ergodic seismic precursors and transfer learning for eruption forecasting at data-scarce volcanoes.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION & POSITIONS -->
+<section>
+  <div class="container" style="display:grid; grid-template-columns:1fr 1fr; gap:3rem;">
+    <div>
+      <h2 class="section-title">Education</h2>
+      <div class="awards-list">
+        <div class="award-item">
+          <div class="award-year">2020</div>
+          <div class="award-body">
+            <h4>PhD, Engineering Science</h4>
+            <p>University of Auckland, New Zealand</p>
+          </div>
+        </div>
+        <div class="award-item">
+          <div class="award-year">2016</div>
+          <div class="award-body">
+            <h4>MSc, Geophysics</h4>
+            <p>University of Chile</p>
+          </div>
+        </div>
+        <div class="award-item">
+          <div class="award-year">2013</div>
+          <div class="award-body">
+            <h4>BSc, Geophysics</h4>
+            <p>University of Chile</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div>
+      <h2 class="section-title">Positions</h2>
+      <div class="awards-list">
+        <div class="award-item">
+          <div class="award-year" style="font-size:0.85rem; padding-top:0.2rem;">2026–</div>
+          <div class="award-body">
+            <h4>Lecturer (Associate Professor), Civil and Environmental Engineering</h4>
+            <p>University of Canterbury, Christchurch, NZ</p>
+          </div>
+        </div>
+        <div class="award-item">
+          <div class="award-year" style="font-size:0.85rem; padding-top:0.2rem;">2022–2025</div>
+          <div class="award-body">
+            <h4>Postdoctoral Researcher, Civil and Environmental Engineering</h4>
+            <p>University of Canterbury, Christchurch, NZ</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <div>
+        <h4>Dr Alberto Ardid</h4>
+        <p>Lecturer (Associate Professor), Civil and Environmental Engineering<br>University of Canterbury<br>Christchurch, New Zealand</p>
+        <p style="margin-top:0.75rem;"><i class="fas fa-phone" style="margin-right:0.4rem;"></i>+64 3 369 1487</p>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="research.html">Research</a></li>
+          <li><a href="publications.html">Publications</a></li>
+          <li><a href="teaching.html">Teaching &amp; Students</a></li>
+          <li><a href="consultancy.html">Consultancy</a></li>
+          <li><a href="media.html">Outreach &amp; Media</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Profiles</h4>
+        <ul>
+          <li><a href="https://scholar.google.com/citations?user=Cnxcz8AAAAAJ" target="_blank" rel="noopener">Google Scholar</a></li>
+          <li><a href="https://orcid.org/0000-0001-8040-8193" target="_blank" rel="noopener">ORCID</a></li>
+          <li><a href="https://www.linkedin.com/in/alberto-ardid" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://twitter.com/AlbertoArdid" target="_blank" rel="noopener">X / Twitter</a></li>
+          <li><a href="https://profiles.canterbury.ac.nz/Alberto-Ardid" target="_blank" rel="noopener">UC Profile</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="footer-copy">&copy; 2026 Alberto Ardid, University of Canterbury</p>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('navToggle').addEventListener('click', function() {
+    document.getElementById('navLinks').classList.toggle('open');
+  });
+
+  var _avatar = document.getElementById('navAvatar');
+  var _lb = document.getElementById('lightbox');
+  if (_avatar && _lb) {
+    _avatar.addEventListener('click', function(e) { e.stopPropagation(); _lb.classList.add('open'); });
+    _lb.addEventListener('click', function() { _lb.classList.remove('open'); });
+    document.addEventListener('keydown', function(e) { if (e.key === 'Escape') _lb.classList.remove('open'); });
+  }</script>
+</body>
+</html>
+

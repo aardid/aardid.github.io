@@ -1,0 +1,300 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Research | Dr Alberto Ardid</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<header>
+  <nav>
+    <a class="nav-brand" href="index.html">Dr Alberto <span>Ardid</span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">&#9776;</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="research.html" class="active">Research</a></li>
+      <li><a href="publications.html">Publications</a></li>
+      <li><a href="teaching.html">Teaching</a></li>
+      <li><a href="consultancy.html">Consultancy</a></li>
+      <li><a href="media.html">Outreach &amp; Media</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <img class="nav-avatar" src="img/profile.jpg" alt="Dr Alberto Ardid" id="navAvatar" title="Dr Alberto Ardid">
+  </nav>
+</header>
+<div class="lightbox" id="lightbox">
+  <img src="img/profile.jpg" alt="Dr Alberto Ardid">
+</div>
+
+<div class="page-header" style="background: linear-gradient(rgba(10,22,48,0.62), rgba(10,22,48,0.75)), url('img/volc1.jpg') center 35%/cover no-repeat; padding: 4.5rem 0 3.5rem;">
+  <div class="container">
+    <h1>Research</h1>
+    <p>AI and geophysics for natural hazard forecasting across multiple hazard systems</p>
+  </div>
+</div>
+
+<!-- OVERVIEW -->
+<section>
+  <div class="container">
+    <h2 class="section-title">Overview</h2>
+    <p style="max-width:780px; line-height:1.85; margin-bottom:1.5rem;">
+      My group develops <strong>probabilistic and machine learning models for natural hazard forecasting</strong>.
+      We integrate time series analysis, Bayesian inference, and deep learning with real-time
+      observational data to build tools that generalise across hazard systems and operate in
+      under-resourced monitoring settings. Key hazards include volcanic eruptions, wildfires,
+      snow avalanches, and floods.
+    </p>
+    <p style="max-width:780px; line-height:1.85;">
+      A unifying thread across our work is <em>transferability</em>: extracting seismic, meteorological,
+      or geophysical signal patterns at well-monitored sites and applying them, via transfer learning
+      and ergodic statistical frameworks, to sites with sparse historical records. Our publications
+      appear in <em>Nature Communications</em>, <em>Journal of Geophysical Research</em>,
+      <em>Geophysical Research Letters</em>, and the <em>International Journal of Wildland Fire</em>.
+    </p>
+  </div>
+</section>
+
+<!-- RESEARCH AREA 1 -->
+<section class="bg-light" id="volcanoes">
+  <div class="container">
+    <h2 class="section-title">🌋 Volcanic Eruption Forecasting</h2>
+    <p style="max-width:780px; line-height:1.85; margin-bottom:1.5rem;">
+      Volcanic eruptions pose major risks to communities and infrastructure, yet forecasting them
+      remains difficult, particularly at volcanoes with little monitoring history. We use machine
+      learning trained on seismic data to identify transferable eruption precursors.
+    </p>
+    <div class="research-grid">
+      <div class="research-card">
+        <h3>Seismic Precursors &amp; Transfer Learning</h3>
+        <p>Our <em>ergodic</em> framework pools seismic features across 24 volcanoes to build generalisable
+        eruption forecast models. Transfer learning then adapts these to data-scarce targets, achieving
+        short-term forecast skill at volcanoes never seen during training.</p>
+        <p style="margin-top:0.75rem; font-size:0.82rem; color:var(--text-light);">
+          Key paper: <em>Nature Communications</em> (2025) &bull;
+          <a href="https://doi.org/10.1038/s41467-025-56689-x" target="_blank" rel="noopener">doi:10.1038/s41467-025-56689-x</a>
+        </p>
+      </div>
+      <div class="research-card">
+        <h3>Whakaari / White Island (2019 Eruption)</h3>
+        <p>Using the displacement seismic amplitude ratio (DSAR) as a proxy for shallow hydrothermal
+        sealing, we showed that precursory signals before the deadly 2019 Whakaari eruption generalise
+        to eruptions at other volcanoes worldwide.</p>
+        <p style="margin-top:0.75rem; font-size:0.82rem; color:var(--text-light);">
+          Key paper: <em>Nature Communications</em> (2022) &bull;
+          <a href="https://doi.org/10.1038/s41467-022-29681-y" target="_blank" rel="noopener">doi:10.1038/s41467-022-29681-y</a>
+          &bull; 60 citations
+        </p>
+      </div>
+      <div class="research-card">
+        <h3>Template Matching for Hidden Fluid Release</h3>
+        <p>Multi-timescale template matching applied to Ruapehu, Copahue, and Kawah Ijen detects
+        hidden fluid-release episodes beneath crater lakes, a key precursory process rarely
+        captured by standard monitoring.</p>
+        <p style="margin-top:0.75rem; font-size:0.82rem; color:var(--text-light);">
+          Key paper: <em>JGR Solid Earth</em> (2023) &bull;
+          <a href="https://doi.org/10.1029/2023JB026729" target="_blank" rel="noopener">doi:10.1029/2023JB026729</a>
+        </p>
+      </div>
+      <div class="research-card">
+        <h3>Steamboat Geyser Eruption Forecasting</h3>
+        <p>We investigate time scales, differentiability, and detectability of seismic precursors
+        at Steamboat Geyser (Yellowstone) using data-driven methods, bridging volcano and geyser
+        forecasting science.</p>
+        <p style="margin-top:0.75rem; font-size:0.82rem; color:var(--text-light);">
+          Key paper: <em>JGR: Machine Learning and Computation</em> (2025) &bull;
+          <a href="https://doi.org/10.1029/2024JH000569" target="_blank" rel="noopener">doi:10.1029/2024JH000569</a>
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RESEARCH AREA 2 -->
+<section id="wildfire">
+  <div class="container">
+    <h2 class="section-title">🔥 Wildfire Danger Forecasting</h2>
+    <p style="max-width:780px; line-height:1.85; margin-bottom:1.5rem;">
+      As climate change intensifies wildfire risks globally, decision-makers urgently need
+      high-frequency, real-time fire danger information. We build ML models that deliver
+      sub-hourly fire potential estimates from standard weather station data.
+    </p>
+    <div class="research-grid">
+      <div class="research-card">
+        <h3>Sub-hourly Fire Potential Forecasting</h3>
+        <p>Using time series of surface weather variables (temperature, humidity, wind, moisture),
+        our ML pipeline produces fire-potential updates every 30 minutes, far finer resolution
+        than existing daily danger indices.</p>
+        <p style="margin-top:0.75rem; font-size:0.82rem; color:var(--text-light);">
+          Key paper: <em>IJWF</em> (2025) &bull;
+          <a href="https://doi.org/10.1071/WF24113" target="_blank" rel="noopener">doi:10.1071/WF24113</a>
+        </p>
+      </div>
+      <div class="research-card">
+        <h3>Cross-Region Transfer Learning</h3>
+        <p>Models trained on regions with rich fire-weather records are adapted via transfer
+        learning to Australian regions with limited historical data, demonstrating economic value
+        of sub-hourly forecasts across diverse climatic settings.</p>
+        <p style="margin-top:0.75rem; font-size:0.82rem; color:var(--text-light);">
+          Key paper: <em>IJWF</em> (2026) &bull;
+          <a href="https://doi.org/10.1071/wf25221" target="_blank" rel="noopener">doi:10.1071/wf25221</a>
+        </p>
+      </div>
+      <div class="research-card">
+        <h3>From Forecast Skill to Economic Value</h3>
+        <p>We link forecast skill metrics to decision-theoretic and socio-economic value frameworks,
+        providing practitioners with guidance on when and where ML fire forecasts justify
+        operational deployment.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RESEARCH AREA 3 -->
+<section class="bg-light" id="geothermal">
+  <div class="container">
+    <h2 class="section-title">♨️ Geothermal &amp; Geyser Systems</h2>
+    <p style="max-width:780px; line-height:1.85; margin-bottom:1.5rem;">
+      Geothermal systems and geysers offer natural laboratories for understanding hydrothermal
+      fluid dynamics. We apply Bayesian geophysical inversion and multi-channel data modelling
+      to image subsurface structure and quantify heat transfer.
+    </p>
+    <div class="research-grid">
+      <div class="research-card">
+        <h3>Bayesian Magnetotelluric Inversion</h3>
+        <p>We developed a Bayesian MT inversion method using methylene blue (MeB) structural priors
+        to image shallow clay caps in geothermal fields, providing uncertain, probabilistic estimates
+        of subsurface conductors at Wairakei-Tauhara.</p>
+        <p style="margin-top:0.75rem; font-size:0.82rem; color:var(--text-light);">
+          Key paper: <em>Geophysics</em> (2021) &bull;
+          <a href="https://doi.org/10.1190/geo2020-0226.1" target="_blank" rel="noopener">doi:10.1190/geo2020-0226.1</a>
+          &bull; 25 citations
+        </p>
+      </div>
+      <div class="research-card">
+        <h3>Geothermal Heat Flux Quantification</h3>
+        <p>Multi-channel data modelling of temperature, MT, and geochemical data constrains
+        heat transfer through the Wairakei-Tauhara system, with implications for reservoir
+        management and sustainability.</p>
+        <p style="margin-top:0.75rem; font-size:0.82rem; color:var(--text-light);">
+          Key paper: <em>GRL</em> (2021) &bull;
+          <a href="https://doi.org/10.1029/2020GL092056" target="_blank" rel="noopener">doi:10.1029/2020GL092056</a>
+          &bull; 21 citations
+        </p>
+      </div>
+      <div class="research-card">
+        <h3>Geyser Plumbing Geometry</h3>
+        <p>Ground deformation data at El Tatio and other geyser fields are used to infer plumbing
+        geometry (reservoir shape, conduit dimensions), improving our understanding of
+        geyser eruption dynamics and seismic coupling.</p>
+        <p style="margin-top:0.75rem; font-size:0.82rem; color:var(--text-light);">
+          Key paper: <em>JGR Solid Earth</em> (2019) &bull;
+          <a href="https://doi.org/10.1029/2018JB016454" target="_blank" rel="noopener">doi:10.1029/2018JB016454</a>
+          &bull; 18 citations
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RESEARCH AREA 4 -->
+<section id="hydrology">
+  <div class="container">
+    <h2 class="section-title">🌊 Floods, Hydrology &amp; Avalanches</h2>
+    <div class="research-grid">
+      <div class="research-card">
+        <h3>Real-Time Flood Forecasting</h3>
+        <p>Physics-informed LSTM models for real-time river flow prediction in New Zealand catchments
+        (e.g. Buller River), combining process understanding with the pattern-recognition strengths
+        of deep learning.</p>
+      </div>
+      <div class="research-card">
+        <h3>ML in Hydrology Education</h3>
+        <p>We demonstrate how modern ML approaches can be integrated into hydrology curricula,
+        using river flow modelling as a case study to bridge data science and environmental
+        engineering pedagogy.</p>
+        <p style="margin-top:0.75rem; font-size:0.82rem; color:var(--text-light);">
+          Key paper: <em>Journal of Hydrology NZ</em> (2024) &bull;
+          Ardid, Pahlow, &amp; Dempsey
+        </p>
+      </div>
+      <div class="research-card">
+        <h3>Avalanche Detection via Infrasound</h3>
+        <p>Using infrasound sensors in the Hooker Valley (Aoraki/Mt Cook area), we detect and
+        characterise snow avalanche activity, developing automated ML-based detection pipelines
+        for remote mountain settings.</p>
+        <p style="margin-top:0.75rem; font-size:0.82rem; color:var(--text-light);">
+          Key paper: <em>NZ Journal of Geology and Geophysics</em> (2026) &bull;
+          Watson, Miller, Anderson, Toney, &amp; Ardid
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GRANTS -->
+<section class="bg-light">
+  <div class="container">
+    <h2 class="section-title">Grants &amp; Funding</h2>
+    <div class="grant-list">
+      <div class="grant-item">
+        <h4>Adapting to Climate Change Through Stronger Geothermal Enterprises</h4>
+        <p>Ministry of Business, Innovation &amp; Employment (MBIE) &bull; 2022–2027</p>
+      </div>
+      <div class="grant-item">
+        <h4>Transitioning Taranaki to a Volcanic Future</h4>
+        <p>Ministry of Business, Innovation &amp; Employment (MBIE) &bull; 2021–2024</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <div>
+        <h4>Alberto Ardid</h4>
+        <p>Lecturer, Civil and Environmental Engineering<br>University of Canterbury<br>Christchurch, New Zealand</p>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="research.html">Research</a></li>
+          <li><a href="publications.html">Publications</a></li>
+          <li><a href="teaching.html">Teaching &amp; Students</a></li>
+          <li><a href="consultancy.html">Consultancy</a></li>
+          <li><a href="media.html">Outreach &amp; Media</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Profiles</h4>
+        <ul>
+          <li><a href="https://scholar.google.com/citations?user=Cnxcz8AAAAAJ" target="_blank" rel="noopener">Google Scholar</a></li>
+          <li><a href="https://orcid.org/0000-0001-8040-8193" target="_blank" rel="noopener">ORCID</a></li>
+          <li><a href="https://profiles.canterbury.ac.nz/Alberto-Ardid" target="_blank" rel="noopener">UC Profile</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="footer-copy">&copy; 2026 Alberto Ardid, University of Canterbury</p>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('navToggle').addEventListener('click', function() {
+    document.getElementById('navLinks').classList.toggle('open');
+  });
+
+  var _avatar = document.getElementById('navAvatar');
+  var _lb = document.getElementById('lightbox');
+  if (_avatar && _lb) {
+    _avatar.addEventListener('click', function(e) { e.stopPropagation(); _lb.classList.add('open'); });
+    _lb.addEventListener('click', function() { _lb.classList.remove('open'); });
+    document.addEventListener('keydown', function(e) { if (e.key === 'Escape') _lb.classList.remove('open'); });
+  }</script>
+</body>
+</html>
+

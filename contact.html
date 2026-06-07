@@ -1,0 +1,249 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Dr Alberto Ardid</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    .contact-section { max-width: 860px; }
+    .ext-links { display:flex; flex-wrap:wrap; gap:0.75rem; margin-top:1.5rem; }
+    .ext-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.55rem 1.1rem;
+      border: 2px solid var(--primary);
+      border-radius: 6px;
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.88rem;
+      transition: all 0.18s;
+    }
+    .ext-link:hover { background: var(--primary); color: #fff; }
+    .ci-row { display:flex; flex-direction:column; gap:1.1rem; }
+    .ci-row li {
+      display: flex;
+      align-items: flex-start;
+      gap: 1rem;
+      font-size: 0.97rem;
+    }
+    .ci-row .ci-icon {
+      color: var(--accent);
+      font-size: 1.15rem;
+      min-width: 24px;
+      padding-top: 0.1rem;
+    }
+    .ci-row strong { display:block; font-size:0.82rem; color:var(--text-light); margin-bottom:0.1rem; }
+    .map-placeholder {
+      background: var(--bg-light);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      height: 280px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      color: var(--text-light);
+      font-size: 0.95rem;
+      text-align: center;
+      gap: 0.5rem;
+    }
+    .map-placeholder i { font-size: 2.5rem; color: var(--accent); }
+  </style>
+</head>
+<body>
+
+<header>
+  <nav>
+    <a class="nav-brand" href="index.html">Dr Alberto <span>Ardid</span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">&#9776;</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="research.html">Research</a></li>
+      <li><a href="publications.html">Publications</a></li>
+      <li><a href="teaching.html">Teaching</a></li>
+      <li><a href="consultancy.html">Consultancy</a></li>
+      <li><a href="media.html">Outreach &amp; Media</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+    <img class="nav-avatar" src="img/profile.jpg" alt="Dr Alberto Ardid" id="navAvatar" title="Dr Alberto Ardid">
+  </nav>
+</header>
+<div class="lightbox" id="lightbox">
+  <img src="img/profile.jpg" alt="Dr Alberto Ardid">
+</div>
+
+<div class="page-header">
+  <div class="container">
+    <h1>Contact</h1>
+    <p>Get in touch for collaborations, student enquiries, media, or speaking requests</p>
+  </div>
+</div>
+
+<section>
+  <div class="container contact-section">
+    <div class="contact-grid">
+
+      <!-- Contact details -->
+      <div>
+        <h2 class="section-title">Contact Details</h2>
+        <ul class="ci-row" style="list-style:none;">
+
+          <li>
+            <span class="ci-icon"><i class="fas fa-envelope"></i></span>
+            <div>
+              <strong>Email</strong>
+              <a href="mailto:alberto.ardid@canterbury.ac.nz">alberto.ardid@canterbury.ac.nz</a>
+            </div>
+          </li>
+
+          <li>
+            <span class="ci-icon"><i class="fas fa-phone"></i></span>
+            <div>
+              <strong>Phone</strong>
+              +64 3 369 1487
+            </div>
+          </li>
+
+          <li>
+            <span class="ci-icon"><i class="fas fa-building"></i></span>
+            <div>
+              <strong>Department</strong>
+              Civil and Environmental Engineering<br>
+              University of Canterbury<br>
+              Christchurch 8041, New Zealand
+            </div>
+          </li>
+
+          <li>
+            <span class="ci-icon"><i class="fas fa-map-marker-alt"></i></span>
+            <div>
+              <strong>Campus</strong>
+              Te Whare Wānanga o Waitaha, University of Canterbury<br>
+              20 Kirkwood Ave, Ilam, Christchurch 8041
+            </div>
+          </li>
+
+        </ul>
+
+        <div class="ext-links" style="margin-top:2rem;">
+          <a class="ext-link" href="https://scholar.google.com/citations?user=Cnxcz8AAAAAJ" target="_blank" rel="noopener">
+            <i class="fas fa-graduation-cap"></i> Google Scholar
+          </a>
+          <a class="ext-link" href="https://orcid.org/0000-0001-8040-8193" target="_blank" rel="noopener">
+            <i class="fab fa-orcid"></i> ORCID
+          </a>
+          <a class="ext-link" href="https://www.linkedin.com/in/alberto-ardid" target="_blank" rel="noopener">
+            <i class="fab fa-linkedin"></i> LinkedIn
+          </a>
+          <a class="ext-link" href="https://twitter.com/AlbertoArdid" target="_blank" rel="noopener">
+            <i class="fab fa-x-twitter"></i> X / Twitter
+          </a>
+          <a class="ext-link" href="https://profiles.canterbury.ac.nz/Alberto-Ardid" target="_blank" rel="noopener">
+            <i class="fas fa-university"></i> UC Profile
+          </a>
+          <a class="ext-link" href="https://theconversation.com/profiles/alberto-ardid-1336754" target="_blank" rel="noopener">
+            <i class="fas fa-pen-nib"></i> The Conversation
+          </a>
+        </div>
+      </div>
+
+      <!-- Map / Location -->
+      <div>
+        <h2 class="section-title">Location</h2>
+        <div class="map-placeholder">
+          <i class="fas fa-map-marker-alt"></i>
+          <p>University of Canterbury<br>Christchurch, New Zealand</p>
+          <a href="https://www.google.com/maps/search/University+of+Canterbury+Christchurch" target="_blank" rel="noopener"
+             style="color:var(--blue-mid); font-size:0.85rem;">Open in Google Maps &rarr;</a>
+        </div>
+        <p style="margin-top:1rem; font-size:0.85rem; color:var(--text-light);">
+          The Department of Civil and Environmental Engineering is located in the Engineering Core
+          precinct on the Ilam campus.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Available for -->
+<section class="bg-light">
+  <div class="container contact-section">
+    <h2 class="section-title">Available For</h2>
+    <div class="research-grid">
+      <div class="research-card" style="border-top-color:var(--primary);">
+        <div class="icon"><i class="fas fa-flask" style="font-size:1.6rem;color:var(--primary);"></i></div>
+        <h3>Research Collaboration</h3>
+        <p>Interested in joint projects on natural hazard forecasting, geophysical data science, or ML applications in the earth sciences. International collaborations welcome.</p>
+      </div>
+      <div class="research-card" style="border-top-color:var(--primary);">
+        <div class="icon"><i class="fas fa-user-graduate" style="font-size:1.6rem;color:var(--primary);"></i></div>
+        <h3>Student Supervision</h3>
+        <p>Enquiries welcome from prospective Honours, Masters, and PhD students. See the <a href="teaching.html">Teaching &amp; Students</a> page for current research areas.</p>
+      </div>
+      <div class="research-card" style="border-top-color:var(--primary);">
+        <div class="icon"><i class="fas fa-microphone" style="font-size:1.6rem;color:var(--primary);"></i></div>
+        <h3>Media &amp; Speaking</h3>
+        <p>Available for media interviews, public lectures, and keynote talks on volcanic hazards, wildfire risk, and the use of AI in natural disaster preparedness.</p>
+      </div>
+      <div class="research-card" style="border-top-color:var(--primary);">
+        <div class="icon"><i class="fas fa-handshake" style="font-size:1.6rem;color:var(--primary);"></i></div>
+        <h3>Consulting</h3>
+        <p>Open to consulting engagements in geophysical data analysis, hazard risk modelling, and machine learning system development for environmental applications.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <div>
+        <h4>Alberto Ardid</h4>
+        <p>Lecturer, Civil and Environmental Engineering<br>University of Canterbury<br>Christchurch, New Zealand</p>
+        <p style="margin-top:0.75rem;"><i class="fas fa-phone" style="margin-right:0.4rem;"></i>+64 3 369 1487</p>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="research.html">Research</a></li>
+          <li><a href="publications.html">Publications</a></li>
+          <li><a href="teaching.html">Teaching &amp; Students</a></li>
+          <li><a href="consultancy.html">Consultancy</a></li>
+          <li><a href="media.html">Outreach &amp; Media</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Profiles</h4>
+        <ul>
+          <li><a href="https://scholar.google.com/citations?user=Cnxcz8AAAAAJ" target="_blank" rel="noopener">Google Scholar</a></li>
+          <li><a href="https://orcid.org/0000-0001-8040-8193" target="_blank" rel="noopener">ORCID</a></li>
+          <li><a href="https://profiles.canterbury.ac.nz/Alberto-Ardid" target="_blank" rel="noopener">UC Profile</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="footer-copy">&copy; 2026 Alberto Ardid , University of Canterbury</p>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('navToggle').addEventListener('click', function() {
+    document.getElementById('navLinks').classList.toggle('open');
+  });
+
+  var _avatar = document.getElementById('navAvatar');
+  var _lb = document.getElementById('lightbox');
+  if (_avatar && _lb) {
+    _avatar.addEventListener('click', function(e) { e.stopPropagation(); _lb.classList.add('open'); });
+    _lb.addEventListener('click', function() { _lb.classList.remove('open'); });
+    document.addEventListener('keydown', function(e) { if (e.key === 'Escape') _lb.classList.remove('open'); });
+  }</script>
+</body>
+</html>
+
